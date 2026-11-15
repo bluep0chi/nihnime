@@ -17,6 +17,12 @@ npm start
 
 Stack dipin ke Next.js 16.4.6, React 19.3.1, dan Tailwind CSS 4.3.5. Lihat [DEPLOY.md](DEPLOY.md) untuk deployment.
 
+### Google AdSense
+
+ID penayang berada di `lib/adsense.mjs`; tag verifikasi dan skrip AdSense dimuat oleh layout global, sedangkan `public/ads.txt` berisi otorisasi penjual Google. Jika ID berubah, perbarui keduanya dan jalankan `npm test`.
+
+Skrip dapat menampilkan iklan otomatis setelah deployment jika situs disetujui dan Auto Ads aktif di akun; tidak ada unit iklan manual yang dibuat di sini. Penambahan kode tidak menjamin persetujuan Google. Pastikan hak tayang dan monetisasi, kebijakan privasi/izin yang diperlukan, dan [kebijakan AdSense untuk situs streaming](https://support.google.com/adsense/answer/23921?hl=id) sebelum menayangkan iklan.
+
 ### Preview tanpa akses ke AnimeIn
 
 Mode demo harus **diaktifkan secara eksplisit**, dan seluruh daftar dalam mode ini merupakan contoh, bukan data terkini:
